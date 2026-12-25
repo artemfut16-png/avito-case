@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кейс компании</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#17171b;font:19px/1.6 Arial,sans-serif;overflow-wrap:anywhere}
+main{width:min(94%,1160px);margin:auto}header{max-width:950px;margin:auto}
+h1{font-size:clamp(23px,3vw,30px);line-height:1.45;margin:40px 0}
+section,footer{border-top:1px solid #ccc;padding:36px 0}
+h2{font-size:1.2em;margin:0 0 24px}p{margin:22px 0}
+figure{margin:24px 0 0;aspect-ratio:2;background:linear-gradient(145deg,#f6f7fa,#dde4ee);display:grid;place-items:center;color:#515e72;text-align:center;position:relative}
+figure:before{content:"";position:absolute;inset:14px;border:1px dashed #a7b3c5}
+figure span:before{content:"＋";display:block;font-size:36px;line-height:1.2}
+img,video{width:100%;display:block;max-height:85vh;object-fit:contain}
+button,a{font:inherit;cursor:pointer}button,.cta{border:none;background:#5737db;color:white;padding:15px 26px;border-radius:7px;display:table;margin:28px auto;text-decoration:none;text-align:center;font-weight:bold}
+button:hover,.cta:hover{background:#3923a9}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid figure{aspect-ratio:16/9}
+footer{text-align:center;font-size:15px;color:#596174}footer a{color:inherit}
+aside{position:sticky;top:0;background:#17171b;display:flex;justify-content:center;gap:12px;padding:8px;z-index:5}
+aside button{margin:0;font-size:14px;padding:9px 14px}
+.edit [contenteditable]{outline:1px dashed #8975ee;cursor:text}
+.edit [data-media]{cursor:pointer}
+[hidden]{display:none!important}
+@media(max-width:720px){body{font-size:17px}main{width:90%}.grid{grid-template-columns:1fr}figure{font-size:15px}h1{margin:25px 0}section{padding:24px 0}}
+:root {
+  --background: #fafafa;
+  --foreground: #171717;
+  --card: #fafafa;
+  --card-foreground: #171717;
+  --popover: #fafafa;
+  --popover-foreground: #171717;
+  --primary: #171717;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #171717;
+  --muted: #efefef;
+  --muted-foreground: #4d4d4d;
+  --accent: #efefef;
+  --accent-foreground: #171717;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e6e6e6;
+  --input: #e6e6e6;
+  --ring: #171717;
+  --chart-1: #171717;
+  --chart-2: #0070f3;
+  --chart-3: #505050;
+  --chart-4: #7d7d7d;
+  --chart-5: #9f9f9f;
+  --sidebar: #efefef;
+  --sidebar-foreground: #171717;
+  --sidebar-primary: #171717;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ffffff;
+  --sidebar-accent-foreground: #171717;
+  --sidebar-border: #e6e6e6;
+  --sidebar-ring: #171717;
+  --radius: 6px;
+  --font-sans: "GeistSans", system-ui, sans-serif;
+}body{background:var(--background);color:var(--foreground);font:450 clamp(18px,2vw,24px)/1.5 var(--font-sans);letter-spacing:-.04em}
+main{max-width:1080px}
+header{display:flex;flex-direction:column;max-width:none;padding:48px 0}
+h1{order:-1;font-size:clamp(34px,5vw,64px);font-weight:400;line-height:1.06;letter-spacing:-.06em;margin:0 0 24px}
+h2{font-size:clamp(29px,4vw,48px);font-weight:450;letter-spacing:-.05em;line-height:1.12}
+section,footer{border-color:var(--border);padding:48px 0}
+p,footer{color:var(--muted-foreground)}
+strong{color:var(--foreground)}
+figure{background:repeating-linear-gradient(45deg,#fafafa 0 9px,#efefef 9px 10px);border:1px solid var(--border);border-radius:6px;overflow:hidden;font:16px var(--font-sans);letter-spacing:0;color:#444}
+figure:before{display:none}
+figure span{background:white;padding:14px 22px;box-shadow:0 0 0 1px #00000014;border-radius:6px}
+button,.cta{background:#171717;color:white;border-radius:9999px;font:500 16px var(--font-sans);padding:14px 24px;letter-spacing:0}
+button:hover,.cta:hover{background:#383838}
+aside{background:#fafafa;border-bottom:1px solid #e6e6e6;flex-wrap:wrap}
+aside button{background:white;color:#171717;box-shadow:0 0 0 1px #00000014;padding:9px 14px}
+aside button:hover{background:#eee}
+article{border:1px solid #e6e6e6;border-radius:6px;padding:12px;font-size:18px}
+article figure{margin:0}
+.edit [contenteditable]{outline-color:#999}
+</style>
+
+<main>
+<header>
+<figure data-media><span>Обложка кейса</span></figure>
+<h1>Модульные дома в Калининграде — в 6 раз больше целевых обращений и 5,2 млн ₽ продаж при прежнем бюджете</h1>
+</header>
+<section>
+<h2>Часть 1/3 — Почему менеджеры весь день звонят, а договоров мало?</h2>
+<p>Если вы продаете модульные дома, бани или бытовки и вкладываете в продвижение больше 100 000 ₽ в месяц, посмотрите, на что уходит время ваших менеджеров</p>
+<p>Один человек пришел из Директа узнать цены на будущее, другой нашел объявление на Авито и рассчитывает купить дом за 500 000 ₽, третий оставил телефон только ради каталога</p>
+<p>В отчете у вас три обращения — с кем из этих людей можно договориться о встрече?</p>
+<figure data-media><span>Переписка с руководителем отдела продаж</span></figure>
+<p>У производителя из Калининграда уже были франшиза, собственный цех и готовые проекты домов и бань — покупателей при этом не хватало</p>
+<p>Подрядчик запустил объявления в рекламной сети Яндекса и предложил посетителям сайта скачать каталог в обмен на телефон</p>
+<figure data-media><span>Пример заявки на каталог</span></figure>
+<p>Человек ждал ссылку на проекты, а ему звонил продавец — разговор приходилось начинать с объяснения, откуда у компании его номер</p>
+<p><strong>Как найти тех, кто уже выбирает подрядчика и готов обсуждать договор в ближайшие три месяца?</strong></p>
+<button data-next="solution">Смотреть далее ↓</button>
+</section>
+<section id="solution" hidden>
+<h2>Часть 2/3 — Как мы изменили путь от объявления до встречи</h2>
+<h3>Что видит покупатель, когда сравнивает дома</h3>
+<p>Я выбрал проекты похожей площади и проверил, что входит в стоимость у разных строителей — от фундамента и доставки до монтажа и гарантии</p>
+<p>Отдельно сравнил сроки, рассрочку, размер аванса и фотографии построенных домов с визуализациями</p>
+<figure data-media><span>Таблица сравнения конкурентов</span></figure>
+<p>Затем оставил заявки и послушал, как менеджеры отвечают на вопросы о цене и по каким признакам определяют готовность к сделке</p>
+<p>На сайтах обещали быстрое строительство, но понять до звонка, сколько будет стоить конкретная комплектация и когда можно заехать, было трудно</p>
+<h3>Кого отдел продаж готов пригласить на встречу</h3>
+<p>Договорились считать обращение целевым, если у человека есть участок, он планирует сделку в течение трех месяцев и знает, как оплатит строительство — своими деньгами или через ипотеку с первым взносом</p>
+<h3>Что поменяли в рекламе и на сайте</h3>
+<p>В объявлении указали стартовую цену и предложили заказать дом или баню — так покупатель мог сразу сопоставить предложение со своим бюджетом</p>
+<figure data-media><span>Объявления с ценой</span></figure>
+<p>На сайте показали минимальную стоимость, сроки и условия гарантии, а вместо скачивания каталога предложили расчет сметы</p>
+<p>Для расчета попросили указать, есть ли участок, нужен ли фундамент, сколько человек готов потратить и к какой дате хочет получить дом</p>
+<figure data-media><span>Страница с опросом и расчетом сметы</span></figure>
+<h3>Как менеджеры помогли настроить Директ</h3>
+<p>После звонков продавцы отмечали, кто подходит под условия сделки — эти данные мы передавали в Директ, чтобы система искала людей, похожих на потенциальных покупателей</p>
+<h3>Что получили за три месяца</h3>
+<p>Расходы на рекламу с НДС — <strong>442 400 ₽</strong></p>
+<p>Всего обращений — <strong>524</strong>, из них <strong>70%</strong> прошли квалификацию</p>
+<p>Компания подписала <strong>4 договора на 5 200 000 ₽</strong> — еще несколько клиентов на момент подведения итогов готовились к подписанию</p>
+<figure data-media><span>Комментарий заказчика о результатах</span></figure>
+<p>Цена в объявлении помогла покупателям оценить свои возможности, ответы на вопросы дали менеджерам основу для разговора, а результаты звонков помогли точнее настроить рекламу</p>
+<button data-next="plan">Смотреть далее ↓</button>
+</section>
+<section id="plan" hidden>
+<h2>Часть 3/3 — Как выстроить работу, чтобы получать от 5 до 10 целевых обращений в день?</h2>
+<figure data-media><span>Фотография автора</span></figure>
+<p>Я Артем Целебровский, восемь лет занимаюсь рекламой в Директе — вместе с отделом продаж отслеживаю, какие объявления приводят клиентов к договору и сколько денег приносят эти сделки</p>
+<h3>Бесплатная консультация</h3>
+<p>Если вы расходуете на рекламу от 100 000 ₽ в месяц, напишите мне в Telegram</p>
+<p>На встрече разберем вашу кампанию, оценим возможное число продаж при вашем бюджете и составим план запуска — вы сможете использовать его самостоятельно или обсудить со мной дальнейшую работу</p>
+<a class="cta" href="#">Записаться на консультацию</a>
+<h3>Свободен ли ваш город?</h3>
+<p>В марте могу взять два новых проекта — лично веду рекламу и работаю с одной компанией в городе, чтобы не сталкивать клиентов в борьбе за одного покупателя</p>
+<a class="cta" href="#">Проверить мой город</a>
+<h3>Бонус при обращении в течение 24 часов</h3>
+<p>Напишите мне в Telegram в ближайшие сутки — дополнительно изучу рекламу конкурентов в вашем регионе и покажу, где они теряют покупателей и как привлечь их к вам</p>
+<a class="cta" href="#">Получить анализ конкурентов</a>
+<h3>Условия работы</h3>
+<p>Если за 30 дней с запуска реклама не принесет ни одной заявки, верну всю сумму оплаты</p>
+<p>Лично беру до двух новых проектов в месяц — рекламные кабинеты принадлежат вам, а примеры своей работы могу показать на встрече</p>
+<section><h2>Видеоотзывы клиентов</h2>
+<div class="grid">
+<article><figure data-media data-video><span>Видеоотзыв 1</span></figure><p><strong>Сергей, Краснодар</strong><br>Дома из газобетона</p></article>
+<article><figure data-media data-video><span>Видеоотзыв 2</span></figure><p><strong>Игорь, Красноярск</strong><br>Малоэтажные дома</p></article>
+<article><figure data-media data-video><span>Видеоотзыв 3</span></figure><p><strong>Виталий, Владивосток</strong><br>Модульные дома и бани</p></article>
+</div>
+<a class="cta" href="#">Связаться в Telegram</a>
+</section>
+<footer><p>[Название компании] · [ИНН]</p><a href="#">Политика конфиденциальности</a></footer></section>
+</main>
+<script>
+for(const button of document.querySelectorAll('[data-next]')){
+ button.onclick=()=>{
+ const part=document.getElementById(button.dataset.next)
+ button.hidden=true
+ part.hidden=false
+ part.scrollIntoView()
+ }
+}
+</script></html>
+
+
+
